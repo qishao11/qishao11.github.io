@@ -128,8 +128,10 @@ section p { margin: 0 0 0.8em; }
   display: grid;
   grid-template-columns: 74px 1fr;
   gap: 8px;
-  margin-top: 0.9em;
+  margin-top: 0.45em;
 }
+
+.news li:first-child { margin-top: 0.2em; }
 
 .news .date { font-variant-numeric: tabular-nums; font-weight: 500; }
 
